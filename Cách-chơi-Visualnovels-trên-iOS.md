@@ -13,7 +13,7 @@ ONScripter
 ============
 **AppStore:** [ONSPlayer](https://apps.apple.com/cn/app/id1388250129)
 
-![]![FDF0994B-DB40-4C38-9554-C1484D9ABB4E](https://github.com/xyzbanana/test2/assets/115848045/4dec6bfd-8b45-446a-9da5-f0995ccca280)
+[C8C46FF8-8E51-49B5-9ED9-790503B7AC71](https://github.com/xyzbanana/test2/assets/115848045/2d460ec5-2147-44b5-ad15-414e511da03d)
 
 **Trò chơi liên quan：**
 ![](https://tva1.sinaimg.cn/large/008i3skNly1gze7x0o1i3j30ya0u0q9e.jpg)
