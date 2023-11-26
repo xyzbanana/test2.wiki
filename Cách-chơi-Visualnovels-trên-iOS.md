@@ -16,12 +16,14 @@ ONScripter
 
 
 **Trò chơi liên quan：**
-![](https://tva1.sinaimg.cn/large/008i3skNly1gze7x0o1i3j30ya0u0q9e.jpg)
+![81361735-6B8D-463C-A0F9-5D2A5315F42D](https://github.com/xyzbanana/test2/assets/115848045/2c097805-4ee1-4bd7-b333-4413a5a2dcfb)
+
 
 **Tính năng:** 
 Có một trong các folder 0.txt, 00.txt, nscript.dat và nscript.___ trong thư mục gốc của thư mục. Nói chung, nó cũng chứa các tập tin media nsa
 
-![](https://tva1.sinaimg.cn/large/008i3skNly1gze7aj1up6j316a0cugmr.jpg)
+![9B97ABE8-CCDC-4F15-A71D-05DEB512D5C8](https://github.com/xyzbanana/test2/assets/115848045/e1f60156-0233-4062-8fec-07d40e5c32de)
+
 
 RenpyViewer
 ============
