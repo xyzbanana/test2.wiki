@@ -68,17 +68,19 @@ RPG MV
 ============
 **Required APP:** All kinds of support to run local server are available, use ONSPlayer as an example.
 
-![](https://tva1.sinaimg.cn/large/008i3skNly1gze7zl6bttj30hk0bk74p.jpg)
+![00FFBB31-5833-43EA-83CD-90195E628A4F](https://github.com/xyzbanana/test2/assets/115848045/89cd101f-dff6-4cba-a7f8-99f45ad06348)
 
 **Related games：**
 
-![](https://tva1.sinaimg.cn/large/008i3skNly1gze8057bpbj31kt0u0wog.jpg)
+![E4EA000E-A71F-43A0-A493-6F5BB099C8BB](https://github.com/xyzbanana/test2/assets/115848045/3b6dc7fe-457c-4d94-8c85-76d2b878e45a)
+
 
 **Game features:** 
 
 There are node.dll and www folders in the game folder
 
-![](https://tva1.sinaimg.cn/large/008i3skNly1gze7pvqocxj316s0komz1.jpg)
+![0A88A7AC-689A-4D3F-9B4D-9FBD8837E09A](https://github.com/xyzbanana/test2/assets/115848045/5c34f821-37fd-4bb5-8e4e-8fec6d688185)
+
 -----
 
 ## How to use these apps
