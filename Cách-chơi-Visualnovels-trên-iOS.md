@@ -50,14 +50,17 @@ Chơi game Kirikiri 2
 
 **AppStore:** [XP3Player](https://apps.apple.com/vn/app/xp3player/id1064060287?l=vi)
 
-![](https://tva1.sinaimg.cn/large/008i3skNly1gze7yer6djj30xy0je75m.jpg)
+![E0A27BDC-3F4E-4CDD-B58C-9E97CA32CA2C](https://github.com/xyzbanana/test2/assets/115848045/74262814-5d1d-4de8-a3c5-82421204c91e)
+
 
 **Trò chơi liên quan：**
-![](https://tva1.sinaimg.cn/large/008i3skNly1gze4tvknjtj314q0u0qao.jpg)
+![0C16F5A4-6B64-4603-BBE9-9CE689A1F9ED](https://github.com/xyzbanana/test2/assets/115848045/7f75ccf0-09df-4aae-8acd-229d3a41084c)
+
 
 **Tính năng:** 
 Có file data.xp3 trong thư mục gốc game
-![](https://tva1.sinaimg.cn/large/008i3skNly1gze7z2x5owj30vi0begm4.jpg)
+![C7F420E0-AAF0-4EB4-BABF-4F79E614B5BE](https://github.com/xyzbanana/test2/assets/115848045/efc4d093-a213-44d2-9956-d3429bdad905)
+
 
 -----
 
