@@ -31,15 +31,18 @@ Chơi game Joiplay
 
 **AppStore:** [Renpyviewer](https://apps.apple.com/cn/app/renpyviewer/id1547796767)
 
-![](https://tva1.sinaimg.cn/large/008i3skNly1gze4uv6doxj31hc0u0gnu.jpg)
+![2D7EBE2A-3A37-46E9-8E7C-582D38C64904](https://github.com/xyzbanana/test2/assets/115848045/82f3dafa-c974-4612-b692-aa5e7b38e59e)
+
 
 **Trò chơi liên quan：**
 
-![](https://tva1.sinaimg.cn/large/008i3skNly1gze4uhsgk0j315x0u07a2.jpg)
+![8292F893-4216-4A82-A560-A3D7F0E3D5B5](https://github.com/xyzbanana/test2/assets/115848045/69f9dbc0-e5a1-4b56-8da9-b949be675b92)
+
 
 **Tính năng:** 
 Có thư mục game và Renpy trong thư mục gốc của game
-![](https://tva1.sinaimg.cn/large/008i3skNly1gze7xvddyvj31bs0fo75r.jpg)
+![49F814B7-0E45-4508-8875-F211BAF4BC1D](https://github.com/xyzbanana/test2/assets/115848045/9878d89a-1147-4af6-94d9-41a2c092102f)
+
 
 XP3Player
 ============
